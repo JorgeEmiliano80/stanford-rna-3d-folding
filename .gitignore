@@ -1,0 +1,5 @@
+*.cif
+*.csv
+*.pkl
+PDB_RNA/
+MSA/
