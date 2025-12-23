@@ -1,5 +1,7 @@
-*.cif
-*.csv
-*.pkl
-PDB_RNA/
-MSA/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+models/
+outputs/
+.DS_Store
